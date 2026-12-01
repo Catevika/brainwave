@@ -14,7 +14,7 @@
 		"react": "^19.3.0",
 		"react-dom": "^19.3.0",
 		"react-just-parallax": "^3.1.16",
-		"react-router-dom": "^7.18.3",
+		"react-router-dom": "^7.18.7",
 		"scroll-lock": "^2.1.5"
 	},
 	"devDependencies": {
